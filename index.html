@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Apprentice Sathi</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#eef3f9;color:#17243a}
+header{background:#123b70;color:white;padding:22px;text-align:center}
+header h1{margin:0}
+main{max-width:420px;margin:35px auto;padding:24px;background:white;border-radius:16px;box-shadow:0 5px 20px #0001}
+h2{text-align:center;color:#123b70}
+label{display:block;margin-top:16px;font-weight:bold}
+input,select{width:100%;padding:13px;margin-top:7px;border:1px solid #ccd5e0;border-radius:8px;font-size:16px}
+button{width:100%;padding:14px;margin-top:20px;background:#1764b1;color:white;border:0;border-radius:8px;font-size:16px}
+.small{text-align:center;color:#64748b;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<h1>Apprentice Sathi</h1>
+<p>कर्मचारी उपस्थिति एवं कार्य पोर्टल</p>
+</header>
+<main>
+<h2>Login / लॉगिन</h2>
+<label>Login Type</label>
+<select id="role">
+<option value="employee">Employee / कर्मचारी</option>
+<option value="admin">Admin / व्यवस्थापक</option>
+</select>
+<label>Email</label>
+<input type="email" id="email" placeholder="अपना Email लिखें">
+<label>Password</label>
+<input type="password" id="password" placeholder="Password लिखें">
+<button onclick="login()">Login</button>
+<p class="small">Forgot Password? आगे Firebase से जोड़ा जाएगा।</p>
+</main>
+<script>
+function login(){
+alert("Login सुविधा अगले चरण में Firebase से जोड़ी जाएगी।");
+}
+</script>
+</body>
+</html>
